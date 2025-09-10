@@ -1,2 +1,4 @@
 secrets.py
 venv/
+log.txt
+chat_log.txt
